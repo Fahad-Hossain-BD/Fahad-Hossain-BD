@@ -23,6 +23,7 @@ Our method: **Observe → Strategise → Craft → Evolve**
 - 🤖 AI marketing skills and agent workflows on GitHub
 - 📈 Data-driven outreach and marketing automation
 - 🌍 International client outreach for Bangladeshi creative work
+- 🧰 My curated collection: [Marketing Skills Collection](https://github.com/Fahad-Hossain-BD/marketing-skills-collection) — 29 verified GitHub marketing skills and tools
 
 ## Let's connect
 
