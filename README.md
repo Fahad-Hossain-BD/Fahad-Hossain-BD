@@ -28,5 +28,5 @@ Our method: **Observe → Strategise → Craft → Evolve**
 ## Let's connect
 
 - 🌐 Website: [helloravencommunication.com](https://helloravencommunication.com)
-- 💼 LinkedIn: [Fahad Shuvro](https://www.linkedin.com/in/fahad-shuvro-619796204/)
+- 💼 LinkedIn: [Fahad Shuvro](https://www.linkedin.com/in/fahad-hossain-619796204/)
 - 📍 Dhaka, Bangladesh
